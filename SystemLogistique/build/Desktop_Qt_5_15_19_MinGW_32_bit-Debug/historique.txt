@@ -1,0 +1,53 @@
+2025-09-01 13:54:38 | INIT | Historique chargé
+2025-09-01 13:54:52 | SUPPRESSION | Commande #c1756729628 supprimée
+2025-09-01 14:31:54 | INIT | Historique chargé
+2025-09-01 14:32:04 | AJOUT | Commande ajoutée: montant=2000, livreur=gvhbjk nkjhvhgh
+2025-09-01 14:32:38 | INIT | Historique chargé
+2025-09-01 19:58:23 | INIT | Historique chargé
+2025-09-02 00:41:56 | INIT | Historique chargé
+2025-09-02 00:49:36 | INIT | Historique chargé
+2025-09-02 00:49:46 | INIT | Historique chargé
+2025-09-02 00:49:57 | AJOUT | Commande ajoutée: montant=12200, livreur=af qsfqsfqs
+2025-09-02 00:50:13 | INIT | Historique chargé
+2025-09-02 00:53:18 | INIT | Historique chargé
+2025-09-02 00:54:31 | INIT | Historique chargé
+2025-09-02 00:56:47 | INIT | Historique chargé
+2025-09-02 01:01:58 | INIT | Historique chargé
+2025-09-02 01:02:37 | INIT | Historique chargé
+2025-09-02 01:12:20 | INIT | Historique chargé
+2025-09-02 01:13:09 | INIT | Historique chargé
+2025-09-02 01:16:37 | INIT | Historique chargé
+2025-09-02 01:18:26 | INIT | Historique chargé
+2025-09-02 01:22:22 | INIT | Historique chargé
+2025-09-02 01:24:11 | INIT | Historique chargé
+2025-09-02 01:36:35 | INIT | Historique chargé
+2025-09-02 01:37:03 | INIT | Historique chargé
+2025-09-02 01:37:37 | MODIFICATION | Commande #c1756770596 modifiée: montant=12200, livreur=gvhbjk nkjhvhgh, statut=Statut
+2025-09-02 01:38:39 | INIT | Historique chargé
+2025-09-02 01:38:50 | SUPPRESSION | Commande #c1756770596 supprimée
+2025-09-02 01:39:04 | INIT | Historique chargé
+2025-09-02 01:39:19 | AJOUT | Commande ajoutée: montant=0, livreur=azfazfazfa qazfazsfqsfqs
+2025-09-02 01:39:27 | INIT | Historique chargé
+2025-09-02 01:39:40 | INIT | Historique chargé
+2025-09-02 01:40:37 | INIT | Historique chargé
+2025-09-02 01:44:23 | INIT | Historique chargé
+2025-09-02 01:46:43 | INIT | Historique chargé
+2025-09-02 01:46:57 | SUPPRESSION | Commande #c1756773558 supprimée
+2025-09-02 01:48:34 | INIT | Historique chargé
+2025-09-02 01:59:13 | INIT | Historique chargé
+2025-09-02 01:59:41 | INIT | Historique chargé
+2025-09-02 23:50:11 | INIT | Historique chargé
+2025-09-02 23:50:25 | INIT | Historique chargé
+2025-09-02 23:50:37 | SUPPRESSION | Commande #c1756733522 supprimée
+2025-09-02 23:50:53 | INIT | Historique chargé
+2025-09-02 23:51:12 | AJOUT | Commande ajoutée: montant=400, livreur=fadi belgacem
+2025-09-02 23:51:20 | INIT | Historique chargé
+2025-09-02 23:51:34 | SUPPRESSION | Commande #c1756853469 supprimée
+2025-09-02 23:51:41 | INIT | Historique chargé
+2025-09-03 04:17:52 | INIT | Historique chargé
+2025-09-03 04:18:00 | INIT | Historique chargé
+2025-09-03 04:18:09 | AJOUT | Commande ajoutée: montant=50000, livreur=gvhbjk nkjhvhgh
+2025-09-03 04:36:14 | INIT | Historique chargé
+2025-09-03 04:36:33 | AJOUT | Commande ajoutée: montant=500000, livreur=fadi belgacem
+2025-09-03 04:36:38 | AJOUT | Commande ajoutée: montant=500000, livreur=af qsfqsfqs
+2025-09-03 04:36:54 | INIT | Historique chargé
